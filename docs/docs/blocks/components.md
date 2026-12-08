@@ -1693,6 +1693,8 @@ import Button from '/src/components/button/base';
 
 定义方块物品最大堆叠数量。
 
+另见：_[`minecraft:max_stack_size`](../items/components#minecraftmax_stack_size)物品组件_（配合[`minecraft:block_placer`](../items/components#minecraftblock_placer)组件的`replace_block_item`）。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -1718,6 +1720,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-aabb"/>
 
 定义方块的碰撞箱和选择箱。
+
+另见：_[`minecraft:collision_box`](#minecraftcollision_box)组件_ 和 _[`minecraft:selection_box`](#minecraftselection_box)组件_（当前中国版暂不支持复合碰撞箱与复合选择箱）。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -1931,6 +1935,8 @@ import Button from '/src/components/button/base';
 
 定义方块为一种自定义工作台。
 
+另见：_[`minecraft:crafting_table`](#minecraftcrafting_table)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2001,6 +2007,8 @@ import Button from '/src/components/button/base';
 
 :::
 
+另见：_[`minecraft:movable`](#minecraftmovable)组件_（`piston_block_grabber`功能等价）。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2030,6 +2038,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-block-random-offset"/>
 
 定义方块的偏移。类似于原版的草。
+
+另见：_[`minecraft:random_offset`](#minecraftrandom_offset)组件_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2062,6 +2072,8 @@ import Button from '/src/components/button/base';
 
 定义方块是否可被另一种方块在原位替代（类似于水、草丛或空气）。
 
+另见：_[`minecraft:replaceable`](#minecraftreplaceable)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2090,6 +2102,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-connection"/>
 
 定义方块的连接属性。启用了连接属性的方块可使用[`query.is_connect()`](./molang#其他)查询连接状态。
+
+另见：_[`minecraft:connection`](./traits#minecraftconnection)方块特征_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2149,6 +2163,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-face-directional"/>
 
 定义方块的多面向功能。带有多面向的方块将始终保持方块的北面贴图面向放置此方块的玩家。
+
+另见：_[`minecraft:placement_direction`](./traits#minecraftplacement_direction)方块特征_ 和 _[`minecraft:transformation`](#minecrafttransformation)组件_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2224,6 +2240,8 @@ import Button from '/src/components/button/base';
 
 定义方块所对应的物品的防火属性。
 
+另见：_[`minecraft:fire_resistant`](../items/components#minecraftfire_resistant)物品组件_（配合[`minecraft:block_placer`](../items/components#minecraftblock_placer)组件的`replace_block_item`）。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2252,6 +2270,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-fuel"/>
 
 定义方块对应物品的燃料属性。
+
+另见：_[`minecraft:fuel`](../items/components#minecraftfuel)物品组件_（配合[`minecraft:block_placer`](../items/components#minecraftblock_placer)组件的`replace_block_item`）。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2385,6 +2405,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-may-place-on"/>
 
 定义方块允许被放置或允许存在的条件。
+
+另见：_[`minecraft:placement_filter`](#minecraftplacement_filter)组件_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2796,6 +2818,8 @@ import Button from '/src/components/button/base';
 
 定义方块的红石电源元件或红石机械元件属性。
 
+另见：_[`minecraft:redstone_producer`](#minecraftredstone_producer)组件_ 和 _[`minecraft:redstone_consumer`](#minecraftredstone_consumer)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2835,6 +2859,8 @@ import Button from '/src/components/button/base';
 
 定义方块的红石属性。
 
+另见：_[`minecraft:movable`](#minecraftmovable)组件_（将`movement_type`定义为`popped`时行为等价）。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2863,6 +2889,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-render-layer"/>
 
 定义方块渲染材质。
+
+另见：_[`minecraft:material_instances`](#minecraftmaterial_instances)组件_（通过`render_method`指定渲染方式）。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -2897,6 +2925,8 @@ import Button from '/src/components/button/base';
 
 定义方块是否可含雪（类似矮草丛、花等）。
 
+另见：_[`minecraft:precipitation_interactions`](#minecraftprecipitation_interactions)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2928,6 +2958,8 @@ import Button from '/src/components/button/base';
 
 非实心的方块将不会产生阴影，同时生物在方块内时也不再会产生窒息伤害。
 
+另见：_[`minecraft:collision_box`](#minecraftcollision_box)组件_ 和 _[`minecraft:material_instances`](#minecraftmaterial_instances)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -2956,6 +2988,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/1-json-zujian.html#netease-tier"/>
 
 定义方块的挖掘等级和挖掘相关属性。
+
+另见：_[`minecraft:destructible_by_mining`](#minecraftdestructible_by_mining)组件_（`item_specific_speeds`参数）。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -3033,6 +3067,8 @@ import Button from '/src/components/button/base';
 
 定义方块在水源或水流中表现为含水方块。
 
+另见：_[`minecraft:liquid_detection`](#minecraftliquid_detection)组件_。
+
 <Tabs><TabItem value="参数" label="参数" default>
 
 <treeview>
@@ -3063,6 +3099,8 @@ import Button from '/src/components/button/base';
 定义方块会被水流摧毁，且无法放置在水中（类似红石粉、火把等）。
 
 > **注意**：这里的`destroy`拼写有误，网易误拼写为了`destory`，原文如此。
+
+另见：_[`minecraft:liquid_detection`](#minecraftliquid_detection)组件_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
@@ -3121,6 +3159,8 @@ import Button from '/src/components/button/base';
 <Button text="我的世界开发者官网" url="https://mc.163.com/newdev/docs/mcguide/20-wanfakaifa/15-zidingyiyouxineirong/2-zidingyifangkuai/3-teshufangkuai/7-zidingyihanshuifangkuai.html"/>
 
 定义方块在水源中表现为含水方块（类似台阶、楼梯等）。
+
+另见：_[`minecraft:liquid_detection`](#minecraftliquid_detection)组件_。
 
 <Tabs><TabItem value="参数" label="参数" default>
 
